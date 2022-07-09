@@ -8,6 +8,8 @@ Usage:
 sshyp-mfa is fully dependent on your sshyp password manager entries. In order to add MFA data to an existing sshyp entry, run `sshyp edit -n <target entry>` and add MFA data to the SECOND notes line (the second line is used to avoid the copy function copying the MFA data from the first line). MFA data is read from the [Authenticator](https://gitlab.gnome.org/World/Authenticator) backup format, e.g.:
 
  otpauth://`<OTP METHOD>`/`<ACCOUNT NAME, NOT USED>`?secret=`<SECRET>`&issuer=`<ISSUER, NOT USED>`&algorithm=`<ALGORITHM>`&digits=_<DIGITS>_&period=`<REFRESH PERIOD>
+
+It might be easiest to import all of your MFA keys into [Authenticator](https://gitlab.gnome.org/World/Authenticator), export them into plain text, then add all of the exported MFA data into the second notes line in their respective sshyp entries.
 ***
 Help! What do I put in each of those spaces?
 
