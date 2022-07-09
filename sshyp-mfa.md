@@ -17,7 +17,7 @@ Help! What do I put in each of those spaces?
 
 `<ACCOUNT NAME, NOT USED>` is a part of the Authenticator backup format, but it is not used in sshyp-mfa. Set to anything.
 
-`<SECRET>` refers to the secret used to generate your MFA key. This is usually directly provided by the issuer, but it is sometimes hidden and more easily retrieved by copying it from a QR-compatible MFA app (such as [Aegis](https://github.com/beemdevelopment/Aegis).
+`<SECRET>` refers to the secret used to generate your MFA key. This is usually directly provided by the issuer, but it is sometimes hidden and more easily retrieved by copying it from a QR-compatible MFA app (such as [Aegis](https://github.com/beemdevelopment/Aegis)).
 
 `<ISSUER, NOT USED>` is a part of the Authenticator backup format, but it is not used in sshyp-mfa. Set to anything.
 
