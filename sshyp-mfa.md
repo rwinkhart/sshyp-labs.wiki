@@ -1,9 +1,9 @@
-Installation:
+**Installation:**
 
 Currently, sshyp-mfa is considered an experimental extension for [sshyp v1.1.0+](https://github.com/rwinkhart/sshyp) and thus is not packaged for installation. The current intended installation model is to copy [sshyp-mfa.py](https://raw.githubusercontent.com/rwinkhart/sshyp-labs/main/sshyp-mfa/bin/sshyp-mfa.py) to your system PATH (recommended: /usr/bin/sshyp-mfa) and make it executable (`sudo chmod +x /usr/bin/sshyp-mfa`).
 ***
 ***
-Usage:
+**Usage:**
 
 sshyp-mfa is fully dependent on your sshyp password manager entries. In order to add MFA data to an existing sshyp entry, run `sshyp edit -n <target entry>` and add MFA data to the SECOND notes line (the second line is used to avoid the copy function copying the MFA data from the first line). MFA data is read from the [Authenticator](https://gitlab.gnome.org/World/Authenticator) backup format, e.g.:
 
