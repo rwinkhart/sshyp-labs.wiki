@@ -1,6 +1,8 @@
 **Installation:**
 
 Currently, sshyp-mfa is considered an experimental extension for [sshyp v1.1.0+](https://github.com/rwinkhart/sshyp) and thus is not packaged for installation. The current intended installation model is to copy [sshyp-mfa.py](https://raw.githubusercontent.com/rwinkhart/sshyp-labs/main/sshyp-mfa/bin/sshyp-mfa.py) to your system PATH (recommended: /usr/bin/sshyp-mfa) and make it executable (`sudo chmod +x /usr/bin/sshyp-mfa`).
+
+sshyp-mfa optionally depends on [ValvePython/steam](https://github.com/ValvePython/steam) for Steam TOTP support. This can usually be installed with `pip install -U 'steam[client]'`
 ***
 ***
 **Usage:**
