@@ -15,7 +15,9 @@ sshyp-mfa is fully dependent on your sshyp password manager entries. In order to
 
 It might be easiest to import all of your MFA keys into [Authenticator](https://gitlab.gnome.org/World/Authenticator), export them into plain text, then add all of the exported MFA data into the second notes line in their respective sshyp entries.
 
-To generate and start copying MFA keys to your clipboard, simply run `sshyp-mfa <target entry>`.
+To generate and start copying MFA keys to your clipboard, simply run `sshyp </target entry> copy -m`.*
+
+*only works with sshyp+sshyp-mfa v1.4.0+ | for older releases, run `sshyp-mfa </target entry>`
 ***
 Help! What do I put in each of those spaces?
 
