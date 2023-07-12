@@ -2,14 +2,16 @@
 
 sshyp-mfa is an experimental extension for [sshyp v1.1.0+](https://github.com/rwinkhart/sshyp).
 
-For installation, follow the instructions in the [sshyp wiki](https://github.com/rwinkhart/sshyp/wiki/Installation), using the releases from this repository.
+**For most sshyp-supported platforms, sshyp extensions should be installed from the sshyp tweak menu's "extension management" option.**
 
-sshyp-mfa optionally depends on [ValvePython/steam](https://github.com/ValvePython/steam) for Steam TOTP support. This can usually be installed with `pip install -U 'steam[client]'`
+**For Haiku and Termux _ONLY_, use the packages from the [releases page](https://github.com/rwinkhart/sshyp-labs/releases).**
+
+sshyp-mfa optionally depends on [ValvePython/steam](https://github.com/ValvePython/steam) for Steam TOTP support. This can usually be installed with `pip install -U 'steam[client]'`, or through your system's package manager.
 ***
 ***
 **Usage:**
 
-sshyp-mfa is fully dependent on your sshyp password manager entries. In order to add MFA data to an existing sshyp entry, run `sshyp </entry name> edit -n` and add MFA data to the SECOND notes line (the second line is used to avoid the copy function copying the MFA data from the first line). MFA data is read from the [Authenticator](https://gitlab.gnome.org/World/Authenticator) backup format, e.g.:
+sshyp-mfa is fully dependent on your sshyp password manager entries. In order to add MFA data to an existing sshyp entry, run `sshyp </entry name> edit -n` and add MFA data to the _**SECOND**_ notes line (the second line is used to avoid the copy function copying the MFA data from the first line). MFA data is read from the [Authenticator](https://gitlab.gnome.org/World/Authenticator) backup format, e.g.:
 
  otpauth://`<OTP METHOD>`/`<ACCOUNT NAME, NOT USED>`?secret=`<SECRET>`&issuer=`<ISSUER, NOT USED>`&algorithm=`<ALGORITHM>`&digits=`<DIGITS>`&period=`<REFRESH PERIOD>`
 
@@ -17,9 +19,8 @@ It might be easiest to import all of your MFA keys into [Authenticator](https://
 
 To generate and start copying MFA keys to your clipboard, simply run `sshyp </entry name> copy -m`.*
 
-*only works with sshyp+sshyp-mfa v1.4.0+ | for older releases, run `sshyp-mfa </entry name>`
 ***
-Help! What do I put in each of those spaces?
+**Help! What do I put in each of those spaces?**
 
 `<OTP METHOD>` is almost always 'totp', but in the case of Steam, it needs to be set to 'steam'.
 
