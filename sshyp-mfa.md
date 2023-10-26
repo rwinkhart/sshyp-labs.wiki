@@ -1,6 +1,6 @@
 **Installation:**
 
-sshyp-mfa is an experimental extension for [sshyp v1.1.0+](https://github.com/rwinkhart/sshyp).
+sshyp-mfa is an experimental extension for [sshyp v1.1.0+](https://github.com/rwinkhart/sshyp) that allows for generating totp/Steam otp keys for multi-factor authentication.
 
 **For most sshyp-supported platforms, sshyp extensions should be installed from the sshyp tweak menu's "extension management" option.**
 
