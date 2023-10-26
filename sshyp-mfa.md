@@ -5,8 +5,6 @@ sshyp-mfa is an experimental extension for [sshyp v1.1.0+](https://github.com/rw
 **For most sshyp-supported platforms, sshyp extensions should be installed from the sshyp tweak menu's "extension management" option.**
 
 **For Haiku and Termux _ONLY_, use the packages from the [releases page](https://github.com/rwinkhart/sshyp-labs/releases).**
-
-sshyp-mfa optionally depends on [ValvePython/steam](https://github.com/ValvePython/steam) for Steam TOTP support. This can usually be installed with `pip install -U 'steam[client]'`, or through your system's package manager.
 ***
 ***
 **Usage:**
@@ -17,7 +15,7 @@ sshyp-mfa is fully dependent on your sshyp password manager entries. In order to
 
 It might be easiest to import all of your MFA keys into [Authenticator](https://gitlab.gnome.org/World/Authenticator), export them into plain text, then add all of the exported MFA data into the second notes line in their respective sshyp entries.
 
-To generate and start copying MFA keys to your clipboard, simply run `sshyp </entry name> copy -m`.*
+To generate and start copying MFA keys to your clipboard, simply run `sshyp /<entry name> copy -m`.
 
 ***
 **Help! What do I put in each of those spaces?**
