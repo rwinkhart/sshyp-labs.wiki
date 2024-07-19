@@ -6,7 +6,6 @@ sshyp-mfa is an experimental extension for [sshyp v1.1.0+](https://github.com/rw
 
 **For Haiku and Termux _ONLY_, use the packages from the [releases page](https://github.com/rwinkhart/sshyp-labs/releases).**
 ***
-***
 **Usage:**
 
 sshyp-mfa is fully dependent on your sshyp password manager entries. In order to add MFA data to an existing sshyp entry, run `sshyp </entry name> edit -n` and add MFA data to the _**SECOND**_ notes line (the second line is used to avoid the copy function copying the MFA data from the first line). MFA data is read from the [Authenticator](https://gitlab.gnome.org/World/Authenticator) backup format, e.g.:
