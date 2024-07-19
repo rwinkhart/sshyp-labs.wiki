@@ -1,4 +1,4 @@
-[export-to-libmutton](https://github.com/rwinkhart/sshyp-labs/wiki/export-to-libmutton)
+[export-to-libmutton](https://github.com/rwinkhart/sshyp-labs/wiki/export%E2%80%90to%E2%80%90libmutton)
 
 [sshyp-mfa](https://github.com/rwinkhart/sshyp-labs/wiki/sshyp-mfa)
 
